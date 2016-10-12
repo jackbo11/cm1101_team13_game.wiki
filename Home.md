@@ -1,3 +1,6 @@
+#Map
+![Map](https://raw.githubusercontent.com/jackbo11/cm1101_team13_game/master/map.jpg)
+
 #Player Attributes
  - Gender - used in ring of fire.
  - Name
