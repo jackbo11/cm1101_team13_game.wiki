@@ -1,0 +1,4 @@
+ - Demo of game
+ - Details of implementation (how code works?)
+ - Justification of design decisions
+ - Why 
