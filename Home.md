@@ -3,14 +3,16 @@
  - 20 Minute presentation on Thursday 20th October. 
  - Exhibition on Friday 21st October. 
 
-#Player Attributes
+#Player Attributes - done
+ - Access player attributes using player1.attributename
  - Gender - used in ring of fire.
  - Name
  - Age - if under 18 won't get into the club.
  - Smoker - becomes another variable
  - Difficulty - easy=heavyweight, hard=lightweight
 
-#Player Variables
+#Player Variables - done
+ - Access player attributes using player1.varname
  - Money - Start with £20-30, pay for drinks, entry, food, taxis, etc
  - Drunkenness - x/10 1=sober 10=wasted. Goes up from alcohol and down from food, water, travel, sleep, etc
  - Amount of drink left - x/5 5=full 0=empty
@@ -18,9 +20,11 @@
  - No. of cigarettes left - start with 10 if player is a smoker. Need for a cig affects happiness.
 
 #Time Management
+ - partly done
  - Each action should include a certain amount added to a time value. For example a turn of RoF = t + 2, and buying a drink at the SU = t + 10
 
 #Ring of Fire (ROF)
+ - almost done
  - Should be the main part of the 'pre-drinks' section of the game.
  - Random number between 1 and 13 chosen.
  - 1(A) = 
