@@ -4,7 +4,7 @@
  - Would you like to:
  - Stay
  - find food?
- - Have a shit
+ - Go to toilet
  - go to the bar
  - go outside?
 
